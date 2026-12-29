@@ -1,11 +1,18 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import Login from './router/login'
-import '@fontsource/anton'
+import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+
+import Cadastro from './section/Cadastro.jsx'
+import Login from './section/Login.jsx'
+
+const router = createBrowserRouter([
+  { path: '/', element: <Cadastro /> },
+  { path: '/login', element: <Login /> },
+])
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Login />
+      <RouterProvider router={router} />
   </StrictMode>,
 )
