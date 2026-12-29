@@ -3,8 +3,8 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 
-import Cadastro from './section/Cadastro.jsx'
-import Login from './section/Login.jsx'
+import Cadastro from './router/Cadastro.jsx'
+import Login from './router/login.jsx'
 
 const router = createBrowserRouter([
   { path: '/', element: <Cadastro /> },
