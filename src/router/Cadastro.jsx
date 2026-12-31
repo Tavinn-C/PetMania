@@ -12,10 +12,10 @@ export default function Cadastro(){
                     </h1>
                 <div className='flex flex-col w-full items-center justify-center'>
                     <li className='list-none flex flex-col gap-3 relative -top-38'>
-                    <input type='text' name='' id='' className='border-1 border-[#C9C2FF] rounded w-full h-7' placeholder='Nome' required min={1} max={100}/>
-                    <input type="email" name='' id='' className='border-1 border-[#C9C2FF] rounded w-full h-7' placeholder='E-mail' required min={1} max={150}/>
-                    <input type='password' name='' id='' className='border-1 border-[#C9C2FF] rounded w-full h-7' placeholder='Senha' required min={1} max={20}/>
-                    <input type="password" name="" id="" className='border-1 border-[#C9C2FF] rounded w-full h-7' placeholder='Confirme a senha' required min={1} max={20}/>
+                    <input type='text' name='' id='' className='border-1 border-[#C9C2FF] rounded-lg w-full h-7' placeholder='Nome' required min={1} max={100}/>
+                    <input type="email" name='' id='' className='border-1 border-[#C9C2FF] rounded-lg w-full h-7' placeholder='E-mail' required min={1} max={150}/>
+                    <input type='password' name='' id='' className='border-1 border-[#C9C2FF] rounded-lg w-full h-7' placeholder='Senha' required min={1} max={20}/>
+                    <input type="password" name="" id="" className='border-1 border-[#C9C2FF] rounded-lg w-full h-7' placeholder='Confirme a senha' required min={1} max={20}/>
                     </li>
                         <button type='button' className='bg-[#C96B1C] text-white items-center justify-center flex w-25 h-8 rounded relative -top-30' >Cadastrar</button>
                     <p>Caso senha uma conta faça o seu Login</p>
